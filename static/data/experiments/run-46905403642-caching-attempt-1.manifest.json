@@ -1,0 +1,14 @@
+{
+  "report_id": "run-46905403642-caching-attempt-1",
+  "schema_version": "1.0.0",
+  "files": {
+    "json": "data/experiments/run-46905403642-caching-attempt-1.json.gz",
+    "viewer": "experiments/run-46905403642-caching-attempt-1/index.html",
+    "legacy_html": "reports/experiment_results_20261202152016.html",
+    "legacy_csv": "reports/experiment_results_20261202152016.csv"
+  },
+  "checksums": {
+    "json": "20bb4aef311fa7fa8dfe98076bac4b74dd9f34a7183895b9de6c0d12b870cbf6",
+    "legacy_html": "3859aafb7d3d653fe8aa41d35850dca59f7121eacf2c376229fd617511795497"
+  }
+}
